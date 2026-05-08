@@ -1,0 +1,35 @@
+/* src/components/EmptyState.module.css */
+
+.wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 5rem 2rem;
+  text-align: center;
+  gap: 1rem;
+  animation: fadeIn 0.3s ease;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to   { opacity: 1; }
+}
+
+.icon {
+  font-size: 3rem;
+  opacity: 0.5;
+}
+
+.title {
+  font-family: var(--font-display);
+  font-size: 1.3rem;
+  font-weight: 700;
+  color: var(--text-2);
+}
+
+.message {
+  font-size: 0.9rem;
+  color: var(--text-3);
+  line-height: 1.6;
+}
